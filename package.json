@@ -1,0 +1,9 @@
+{
+  "name": "feed-cursor-audit",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Audit recorded cursor-pagination traces for continuity, duplicate items, and gaps.",
+  "type": "module",
+  "engines": {"node": ">=20"},
+  "scripts": {"test": "node --test", "demo": "node audit.mjs examples/healthy.json"}
+}

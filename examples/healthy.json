@@ -1,0 +1,19 @@
+{
+  "order": "asc",
+  "expectedIds": ["widget-a", "widget-b", "widget-c"],
+  "pages": [
+    {
+      "requestCursor": null,
+      "nextCursor": "after-stockroom-a",
+      "items": [
+        {"id": "widget-a", "sortKey": "2026-09-01T09:00:00Z"},
+        {"id": "widget-b", "sortKey": "2026-09-01T09:00:00Z"}
+      ]
+    },
+    {
+      "requestCursor": "after-stockroom-a",
+      "nextCursor": null,
+      "items": [{"id": "widget-c", "sortKey": "2026-09-01T11:00:00Z"}]
+    }
+  ]
+}
